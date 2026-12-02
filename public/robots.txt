@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://add-website-71e0e5.netlify.app/sitemap.xml
